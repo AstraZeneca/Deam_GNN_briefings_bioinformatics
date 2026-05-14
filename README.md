@@ -12,6 +12,10 @@
 
 # Deam_GNN
 
+> ESM and ESM+GNN models for predicting asparagine deamidation in biologics — code accompanying the *Briefings in Bioinformatics* publication.
+
+**Publication:** *Accurate Prediction of Asparagine Deamidation in Biologics Using Advanced Machine Learning Models*
+
 Deam_GNN provides machine-learning pipelines for predicting asparagine deamidation from protein sequence and structure. The repository includes a sequence-only ESM baseline and a structure-aware ESM+GNN model designed to capture both local sequence context and structural information relevant to deamidation susceptibility. This code accompanies our study on accurate deamidation prediction in biologics and is intended to support reproducible training, evaluation, and future extension of the proposed models.
 
 Deam_GNN contains training code for deamidation prediction using:
